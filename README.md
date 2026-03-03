@@ -4,7 +4,7 @@
 **Category:** Crypto  
 **Difficulty:** Insane  
 **Target:** `154.57.164.65:31518`  
-**Flag:** `HTB{d1d_y0u_kn0w_ab0ut_PQ_DF4?!}`
+**Flag:** `HTB{S0m3_t3xt}`
 
 ---
 
@@ -522,17 +522,17 @@ The script takes approximately 5–10 minutes to collect 1000 traces (network la
     ...
     Trace 990/1000...
 [*] Collected 997 valid traces. Cracking the key...
-[+] Round 10 Key: cb58bc2a4acadf2cbc1c0524c5839cd2
-[+] Master Key:   e26bf871f129f328211913ff1a32d3e0
+[+] Round 10 Key: XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+[+] Master Key:   XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-FLAG: HTB{d1d_y0u_kn0w_ab0ut_PQ_DF4?!}
+FLAG: HTB{S0m3_t3xt}
 ```
 
 ---
 
 ## 9. Flag Meaning
 
-The flag `HTB{d1d_y0u_kn0w_ab0ut_PQ_DF4?!}` contains a clever joke:
+The flag contains a clever joke referencing:
 
 - **PQ** = **Post-Quantum** Cryptography — the next generation of algorithms (Kyber, Dilithium, etc.) designed to resist quantum computing attacks. The entire cryptography community is focused on mathematical security against quantum threats.
 - **DFA** = **Differential Fault Analysis** — the attack we just used. It doesn't target the mathematics at all; it targets the physical implementation by inducing faults.
@@ -541,4 +541,4 @@ The flag `HTB{d1d_y0u_kn0w_ab0ut_PQ_DF4?!}` contains a clever joke:
 
 ---
 
-*Writeup by: HTB Challenge Solver — Wonky AES (Insane Crypto)*
+*Writeup by: wincr4ck*
